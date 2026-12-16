@@ -1,1 +1,3 @@
-V4.0 설치: 기존 GitHub Pages 저장소 최상위에 이 폴더의 HTML, JS, JSON, PNG 파일을 업로드하고 Commit changes. 기존 worker 폴더 및 recipes.js는 사용하지 않습니다. 배포 후 새로고침하고 V4.0 표시를 확인하세요. 최초 온라인 접속 후 오프라인 사용 가능. 909가지 조합은 독립적으로 검증된 전통 레시피가 아니라 21개 주재료와 양념, 부재료의 조합입니다. 지원하지 않는 재료는 표시됩니다. 시간은 2인분 예상치이며 익힘 상태를 확인하세요.
+V5.1: 기존 GitHub Pages 저장소 루트에 압축 해제한 파일 8개를 덮어쓰세요. 서버/API 불필요. 조리 방식 필터와 다양성 추천 추가. 분량은 2인 기준 선형 환산, 시간은 예상치. 조합 레시피이며 실제 조리 검증은 하지 않았습니다. 양념 및 도구 보유 여부를 확인하세요. 이전 화면이면 새로고침 후 앱 재실행.
+
+V5.1: 995 recipe combinations, 76 ingredient buttons. Upload all eight files to existing GitHub Pages root. No external API.
